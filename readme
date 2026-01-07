@@ -1,0 +1,41 @@
+# UI-Constrained Agentic Assistant (Deloitte Option 1)
+
+## Overview
+This project implements a **UI-constrained, state-driven agent** that guides users through a multi-step task.  
+Unlike free-form chatbots, the agent’s behavior is **fully controlled by the UI and internal state**, ensuring predictability, recoverability, and bounded output.
+
+It demonstrates **enterprise-grade agentic systems**, where safety, governance, and clarity are essential.
+
+---
+
+## Problem Being Solved
+Traditional chat-based agents struggle with:
+
+- Unbounded responses
+- Loss of task state
+- Poor recovery from user mistakes
+- Lack of visible confidence
+- Difficult governance and auditability
+
+This agent demonstrates how **constraining interaction to UI components and state** improves robustness, user experience, and clarity.
+
+---
+
+## Key Features
+- Maximum response length ≤ 120 characters  
+- No free-text chat  
+- Predefined UI components (buttons, forms, indicators)  
+- Partial task completion & progress tracking  
+- User correction without restarting the task  
+- Dynamic visible confidence and uncertainty  
+
+---
+
+## Architecture Overview
+
+### Layers:
+1. **UI Layer:** Controls allowed interactions; renders outputs and indicators.  
+2. **Agent Logic Layer:** Determines next step based on state and predefined responses.  
+3. **Memory/State Layer:** Tracks user inputs, progress, and partial completion.  
+
+**Flow:**
